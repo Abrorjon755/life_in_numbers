@@ -1,0 +1,8 @@
+# Native splash (matches light scaffold). Regenerate: dart run flutter_native_splash:create --path=flutter_native_splash.yaml
+flutter_native_splash:
+  color: "#F8F9FB"
+  fullscreen: true
+
+  android_12:
+    color: "#F8F9FB"
+    icon_background_color: "#F8F9FB"

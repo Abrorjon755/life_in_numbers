@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "chats": {
+      "$cid": {
+        ".read": "auth != null && (!data.exists() || data.child('participants').child(auth.uid).exists())",
+        ".write": "auth != null && (!data.exists() || data.child('participants').child(auth.uid).exists())"
+      }
+    },
+    "messages": {
+      "$cid": {
+        ".read": "auth != null && root.child('chats/' + $cid + '/participants/' + auth.uid).exists()",
+        ".indexOn": ["createdAt"],
+        "$mid": {
+          ".read": "auth != null && root.child('chats/' + $cid + '/participants/' + auth.uid).exists()",
+          ".write": "auth != null && root.child('chats/' + $cid + '/participants/' + auth.uid).exists() && ((!data.exists() && newData.child('senderId').val() === auth.uid && newData.child('seen').val() === false && newData.hasChildren(['messageId','senderId','receiverId','text','createdAt','seen'])) || (data.exists() && data.child('receiverId').val() === auth.uid && data.child('senderId').val() != auth.uid && newData.child('receiverId').val() === auth.uid && newData.child('senderId').val() == data.child('senderId').val() && newData.child('seen').val() === true && newData.child('text').val() == data.child('text').val() && newData.child('createdAt').val() == data.child('createdAt').val()))"
+        }
+      }
+    },
+    "userChats": {
+      "$owner": {
+        "$cid": {
+          ".read": "auth != null && auth.uid === $owner",
+          ".write": "auth != null && (auth.uid === $owner || (root.child('chats/' + $cid + '/participants/' + auth.uid).exists() && root.child('chats/' + $cid + '/participants/' + $owner).exists()))"
+        }
+      }
+    }
+  }
+}

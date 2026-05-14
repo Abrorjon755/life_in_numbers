@@ -1,0 +1,398 @@
+{
+  "@@locale": "uz",
+
+  "loginLanguageSheetTitle": "Tilni tanlang",
+  "loginLanguageSheetSelectButton": "Tanlash",
+  "loginLanguageRussian": "Русский",
+  "loginLanguageUzbek": "O‘zbekcha",
+  "loginLanguageEnglish": "English",
+
+  "loginPhoneNotFoundError": "Telefon raqami topilmadi",
+  "loginRegistrationTitle": "Kirish",
+  "loginRegistrationSubtitle": "Davom etish uchun telefon raqamingizni kiriting",
+  "loginPhoneLabel": "Telefon raqami",
+  "loginPhoneHint": "99 123 45 67",
+  "loginPhonePrefix": "+998",
+  "loginContinueButton": "Davom etish",
+
+  "loginAgreementPrefix": "Davom etish orqali siz ",
+  "loginAgreementTerms": "Foydalanish shartlari",
+  "loginAgreementMiddle": " va ",
+  "loginAgreementPrivacyPolicy": "Maxfiylik siyosati",
+  "loginAgreementSuffix": " bilan tanishganingizni tasdiqlaysiz.",
+
+  "otpGenericError": "Nimadir xato ketdi. Qayta urinib ko‘ring.",
+  "otpSmsResent": "SMS-kod qayta yuborildi",
+  "otpTitle": "Tasdiqlash",
+  "otpSubtitle": "{phone} raqamiga yuborilgan kodni kiriting",
+  "@otpSubtitle": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "otpResendSms": "SMSni qayta yuborish",
+  "otpResendSmsIn": "{time} dan so‘ng qayta yuborish",
+  "@otpResendSmsIn": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "otpConfirmButton": "Tasdiqlash",
+
+  "homeTitle": "Bosh sahifa",
+  "homeMyClassesSectionTitle": "Mening sinflarim",
+  "homeTodayLessonsSectionTitle": "Bugungi darslar",
+  "homeAllButton": "Barchasi",
+  "homeLoadError": "Yuklashda xatolik",
+  "homeRetryButton": "Qayta urinish",
+  "homeNotifications": "Bildirishnomalar",
+  "homeAllClasses": "Barcha sinflar",
+  "homeAllLessons": "Barcha darslar",
+  "homeLessonStatusCompleted": "Yakunlangan",
+  "homeLessonStatusNow": "Hozir",
+  "homeLessonStatusUpcoming": "Tez orada",
+
+  "commonLoading": "Yuklanmoqda",
+  "commonError": "Xatolik",
+  "commonLoadError": "Yuklashda xatolik",
+  "commonRetry": "Qayta urinish",
+
+  "commonPageNotFound": "Sahifa topilmadi: {error}",
+  "@commonPageNotFound": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "commonInvalidOtpRequest": "OTP so‘rovi noto‘g‘ri",
+
+  "comingSoonWithTitle": "{title} (tez orada)",
+  "@comingSoonWithTitle": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+
+  "mainNavHome": "Bosh sahifa",
+  "mainNavJournal": "Jurnal",
+  "mainNavChats": "Chatlar",
+  "mainNavProfile": "Profil",
+
+  "journalTitle": "Jurnal",
+  "chatTitle": "Chatlar",
+  "chatListEmpty": "Hali suhbatlar yo‘q",
+  "chatListEmptyHint": "Do‘stingizning profilidan xabar yozing.",
+  "chatInputHint": "Xabar yozing…",
+  "chatSendTooltip": "Yuborish",
+  "chatNotFriends": "Suhbatlashish uchun do‘st bo‘lishingiz kerak.",
+  "chatUnreadBadge": "{count, plural, =1{1}other{{count}}}",
+  "@chatUnreadBadge": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "chatLoadingOlder": "Oldingi xabarlar yuklanmoqda…",
+  "chatTimeJustNow": "Hozir",
+  "chatTimeYesterday": "Kecha",
+  "otherUserOpenChatTooltip": "Xabar",
+  "friendsOpenChatTooltip": "Chat",
+  "profileTitle": "Profil",
+  "profileMenuSettings": "Sozlamalar",
+  "profileMenuTerms": "Foydalanish qoidalari",
+  "profileMenuSupport": "Yordam",
+  "profileSupportTelegram": "Telegram orqali yozish",
+  "profileMenuLogout": "Chiqish",
+  "profileLogoutConfirmTitle": "Hisobdan chiqmoqchimisiz?",
+
+  "profilePersonalDataTitle": "Shaxsiy ma'lumotlar",
+  "profilePersonalDataIdLabel": "ID",
+  "profilePersonalDataDobLabel": "Tug'ilgan sana",
+  "profilePersonalDataGenderLabel": "Jinsi",
+  "profilePersonalDataPhoneLabel": "Bog'lanish telefoni",
+  "profilePersonalDataAddressLabel": "Manzil",
+  "profilePersonalDataPassportLabel": "Pasport seriya va raqami",
+
+  "profileAvatarSheetTitle": "Avatar",
+  "profileAvatarSheetGallery": "Galereyadan yuklash",
+  "profileAvatarSheetCamera": "Rasmga olish",
+  "profileAvatarSheetSetPhoto": "Rasmni o'rnatish",
+  "profileAvatarSheetDeletePhoto": "Rasmni o‘chirish",
+
+  "settingsLanguageTitle": "Til",
+  "commonNo": "Yo‘q",
+  "commonYes": "Ha",
+  "commonCancel": "Bekor qilish",
+  "commonClose": "Yopish",
+  "commonErrorGeneric": "Xatolik",
+  "commonSomethingWrong": "Nimadir xato ketdi",
+
+  "shellNavDashboard": "Boshqaruv",
+  "shellNavCalendar": "Taqvim",
+  "shellNavMilestones": "Boshlanishlar",
+  "shellNavChats": "Chatlar",
+  "shellNavProfile": "Profil",
+
+  "profileSectionSocial": "Ijtimoiy",
+  "profileSectionAccount": "Hisob",
+  "profileSectionAppearance": "Ko‘rinish",
+
+  "profileFriendsTitle": "Do‘stlar",
+  "profileFriendsSubtitleEmpty": "Tanishlar bilan ulanish",
+  "profileFriendsConnections": "{count, plural, =1{1 ulanish}other{{count} ulanish}}",
+  "@profileFriendsConnections": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+
+  "profileNavEditTitle": "Profilni tahrirlash",
+  "profileNavEditSubtitle": "Ism, bio va rasm",
+  "profileNavPrivacyTitle": "Maxfiylik",
+  "profileNavPrivacySubtitle": "Kim ko‘radi",
+
+  "profileThemeLabel": "Mavzu",
+  "themeModeSystem": "Tizim",
+  "themeModeLight": "Yorug‘",
+  "themeModeDark": "Qorong‘u",
+  "profileAppearanceHint": "Mavzu va til butun ilovada darhol yangilanadi.",
+  "profileThemeModeSubtitleSystem": "Telefon/y planshet sozlamalariga mos",
+  "profileThemeModeSubtitleLight": "Har doim yorug‘ interfeys",
+  "profileThemeModeSubtitleDark": "Kechasi qulay — qorong‘u rejim",
+
+  "profileLanguageLabel": "Til",
+  "profileLanguageSheetHint": "Katlamni kattalashtirish uchun tutqichni tepaga torting. Tilni bosib darhol tanlang.",
+  "profileLanguageSubtitleEn": "Ingliz interfeysi",
+  "profileLanguageSubtitleRu": "Rus interfeysi",
+  "profileLanguageSubtitleUz": "O‘zbek interfeysi",
+  "profileLanguageUpdated": "Til yangilandi",
+
+  "profileSessionLabel": "Sessiya",
+
+  "profileLoadErrorTitle": "Profil yuklanmadi",
+  "profileLoadErrorSubtitle": "Yangilang yoki qayta urinib ko‘ring.",
+
+  "profileBirthDateLabel": "Tug‘ilgan sana",
+  "profileBirthDateSubtitle": "Hayot statistikasi uchun",
+  "profileBirthDateNotSet": "Kiritilmagan",
+
+  "profileFriendsCountBadge": "{count, plural, =1{1 do‘st}other{{count} do‘st}}",
+  "@profileFriendsCountBadge": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+
+  "milestonesTimelineTitle": "Boshlanishlar",
+  "milestonesTimelineSubtitle": "Yo‘lingiz — yildan-yilga.",
+  "milestonesEmptyBodyHint": "Yutuqlar va burilishlarni yozib boring — tarix shakllanadi.",
+  "milestonesEmptyTitle": "Hozircha bo‘sh",
+  "milestonesFabAdd": "Qo‘shish",
+  "milestonesEmptyPrimary": "Boshlanish qo‘shish",
+  "milestoneSummaryMilestonesPart": "{count, plural, =1{1 qaror nuqtasi}other{{count} boshlanish}}",
+  "@milestoneSummaryMilestonesPart": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "milestoneSummaryYearsPart": "{count, plural, =1{1 yil}other{{count} yil}}",
+  "@milestoneSummaryYearsPart": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "milestoneSummarySeparator": " · ",
+  "milestonesYearMomentsLine": "{count, plural, =1{1 lahza}other{{count} lahza}}",
+  "@milestonesYearMomentsLine": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "milestonesRemoveTitle": "Boshlanishni o‘chirasizmi?",
+  "milestonesRemoveBody": "Bekor bo‘lmaydi. «{title}» qayta tiklanmaydi.",
+  "@milestonesRemoveBody": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "milestonesRemoveConfirm": "O‘chirish",
+  "milestonesLoadFailedTitle": "Boshlanishlar yuklanmadi",
+
+  "friendsTitle": "Do‘stlar",
+  "friendsFindPeopleTooltip": "Insonlarni topish",
+  "friendsTabRequests": "So‘rovlar",
+  "friendsTabRequestsWithCount": "So‘rovlar · {count}",
+  "@friendsTabRequestsWithCount": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "friendsTabYourFriendsCount": "Sizning do‘stlaringiz ({count})",
+  "@friendsTabYourFriendsCount": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "friendsCaughtUpTitle": "Hammasi yangilangan",
+  "friendsCaughtUpBody": "Kelgan do‘stlik so‘rovlari bu yerda.",
+  "friendRequestStubTitle": "Do‘stlik so‘rovi",
+  "friendRequestWantsConnect": "Ulanmoqchi",
+  "friendsDecline": "Rad etish",
+  "friendsAccept": "Qabul qilish",
+  "friendsNoFriendsYetTitle": "Hozircha do‘stlar yo‘q",
+  "friendsNoFriendsBody": "Profillardan jo‘nat yoki odamlarni izla.",
+  "friendsFindPeopleCta": "Insonlarni topish",
+  "friendsCouldNotLoad": "Do‘stlar ro‘yxati yuklanmadi",
+  "friendsSinceLine": "Do‘stlar {date} dan",
+  "@friendsSinceLine": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+
+  "dashboardLifeInNumbers": "Hayot raqamlarda",
+  "dashboardYourLifeHeadline": "Hayotingiz, hozir",
+  "dashboardFriendsSinceLine": "{date} · Bosib profilingizni oching",
+  "@dashboardFriendsSinceLine": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+
+  "addMilestoneTitle": "Yangi boshlanish",
+  "addMilestoneLead": "Muhim lahzani yozib oling — keyin tarixda tahrirlaysiz.",
+  "addMilestoneSectionDetails": "Tafsilotlar",
+  "addMilestoneSectionDetailsHint": "Aniq sarlavha yordam beradi.",
+  "addMilestoneTitleLabel": "Sarlavha",
+  "addMilestoneTitleHint": "masalan, Diplom himoyasi",
+  "addMilestoneTitleError": "Saqlash uchun sarlavha kiriting",
+  "addMilestoneDescLabel": "Tavsif",
+  "addMilestoneDescHint": "Ixtiyoriy — nima, qayerda, kim?",
+  "addMilestoneWhenTitle": "Qachon?",
+  "addMilestoneToday": "Bugun",
+  "addMilestoneYesterday": "Kecha",
+  "addMilestoneTomorrow": "Ertaga",
+  "addMilestonePickDateHint": "Kelajak sanalari mumkin.",
+  "addMilestoneSectionCategory": "Turkum",
+  "addMilestoneSectionCategoryHint": "Guruhlash uchun.",
+  "addMilestoneCancel": "Bekor",
+  "addMilestoneSave": "Saqlash",
+
+  "searchScreenHint": "Foydalanuvchini qidirish",
+  "searchScreenTitleFallback": "Qidiruv",
+
+  "otherUserProfileTitle": "Profil",
+  "userNotFound": "Foydalanuvchi yo‘q",
+
+  "friendDashboardTitle": "Boshqaruv",
+  "friendMilestonesTitle": "Boshlanishlar",
+  "friendMilestonesPrivate": "Bu do‘st boshlanishlarni yopgan.",
+  "friendMilestonesSubtitle": "Uning bosqichlari yillar kesimida.",
+  "friendNoMilestonesYet": "Hozircha yozuvlar yo‘q.",
+
+  "friendTheirLifeHero": "Uning hayoti — hozir",
+
+  "lifeMetricsUnavailable": "Bu profil uchun metrikalar yo‘q.",
+
+  "editProfileSave": "Saqlash",
+  "editProfileDisplayNameLabel": "Ko‘rinadigan ism",
+  "editProfileBioLabel": "Bio",
+  "profilePrivacyTitle": "Maxfiylik",
+  "privacyToggleStatsFriends": "Do‘stlarga hayot statistikasini ko‘rsatish",
+  "privacyToggleHabitsFriends": "Do‘stlarga odatlarni ko‘rsatish",
+  "privacyToggleMilestonesFriends": "Do‘stlarga bosqiclarni ko‘rsatish",
+  "friendRequestFrom": "{name} dan",
+  "@friendRequestFrom": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+
+  "milestoneCategoryEducation": "Ta'lim",
+  "milestoneCategoryCareer": "Kasb",
+  "milestoneCategoryRelationship": "Munosabat",
+  "milestoneCategoryTravel": "Sayohat",
+  "milestoneCategoryHealth": "Salomatlik",
+  "milestoneCategoryPersonal": "Shaxsiy",
+  "milestoneCategoryOther": "Boshqa",
+
+  "dashboardNoData": "Maʼlumot yoʻq",
+  "dashboardStatDaysLived": "Yashagan kunlar",
+  "dashboardStatWeeksLived": "Yashagan haftalar",
+  "dashboardStatSleepYearsApprox": "~ Uxlash yillari (kuniga 8 soat)",
+  "dashboardStatHeartbeatsApprox": "~ Yurak urishlari",
+  "dashboardStatBreathsApprox": "~ Nafaslar",
+  "dashboardStatLifeProgressPercent": "Hayot progressi",
+  "dashboardLifeProgressSubtitle": "{percent}% — taxminan 80 yillik yo‘lning ulushi",
+  "@dashboardLifeProgressSubtitle": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+
+  "ageCounterYearsShort": "y",
+  "ageCounterMonthsShort": "oy",
+  "ageCounterCalendarNote": "(taqvim)",
+  "ageCounterSinceBirthdayLine": "{years} y · {months} oy · tug‘ilgan kundan",
+  "@ageCounterSinceBirthdayLine": {
+    "placeholders": {
+      "years": {},
+      "months": {}
+    }
+  },
+
+  "lifeCalendarBirthDateMissing": "Tug‘ilgan sana yo‘q",
+  "lifeCalendarTitle": "Hayot kalendari",
+  "lifeCalendarIntro": "Har bir kvadrat — hayotingizdan bir hafta. Yillarni scroll qiling va haftani bosib, kayfiyatingizni belgilang.",
+  "lifeCalendarMoodLegend": "Kayfiyatlar",
+  "lifeCalendarMoodProductive": "Unumli",
+  "lifeCalendarMoodHappy": "Xursand",
+  "lifeCalendarMoodHard": "Qiyin",
+  "lifeCalendarMoodTravel": "Sayohat",
+  "lifeCalendarMoodEmptyChip": "Bo‘sh",
+  "lifeCalendarMoodUntagged": "Belgilanmagan",
+  "lifeCalendarWeekHeader": "{weekNumber}-hafta · {year}",
+  "@lifeCalendarWeekHeader": {
+    "placeholders": {
+      "weekNumber": {},
+      "year": {}
+    }
+  },
+  "lifeCalendarWeekFeelPrompt": "Bu hafta qanday o‘tdi?",
+  "lifeCalendarSaveWeek": "Saqlash",
+  "lifeCalendarWeekNoteOptional": "Izoh (ixtiyoriy)",
+
+  "authWelcomeTitle": "Xush kelibsiz",
+  "authSignInSubtitle": "Email va parol bilan kiring.",
+  "authEmailLabel": "Email",
+  "authPasswordLabel": "Parol",
+  "authSignInButton": "Kirish",
+  "authCreateAccountCta": "Hisob ochish",
+  "authRegisterTitle": "Hisob ochish",
+  "authRegisterSubtitle": "Email va parol (kamida 6 belgi).",
+  "authRegisterButton": "Ro‘yxatdan o‘tish",
+  "authEmailHint": "you@example.com",
+  "authLoginErrorFallback": "Kirish xatosi",
+  "authRegisterErrorFallback": "Ro‘yxatdan o‘tish xatosi",
+
+  "onboardingHeroStep0": "Life in Numbers",
+  "onboardingHeroStep1": "Profilingiz",
+  "onboardingSubtitleStep0": "Qachon tug‘ilgansiz? Hayotingizni ko‘rinishga aylantiramiz.",
+  "onboardingSubtitleStep1": "Noyob foydalanuvchi nomi va boshqalar sizni qanday ko‘radi.",
+  "onboardingContinue": "Davom etish",
+  "onboardingUsernameLabel": "Foydalanuvchi nomi",
+  "onboardingUsernameHint": "your_name",
+  "onboardingDisplayNameLabel": "Ko‘rinadigan ism",
+  "onboardingDisplayNameHint": "Ali",
+  "onboardingBioLabel": "Bio (ixtiyoriy)",
+  "onboardingBioHint": "O‘zingiz haqingizda bir necha so‘z",
+  "onboardingBack": "Orqaga",
+  "onboardingStart": "Boshlash",
+  "onboardingErrorUsernameMinLength": "Foydalanuvchi nomi kamida 3 belgi bo‘lishi kerak",
+  "onboardingErrorUsernameChars": "Faqat harflar, raqamlar va pastki chiziq",
+  "onboardingErrorDisplayNameEmpty": "Ko‘rinadigan ism kiriting",
+  "onboardingErrorNotSignedIn": "Kirmagansiz",
+  "onboardingErrorUsernameTaken": "Bu foydalanuvchi nomi band",
+
+  "otherUserAddFriend": "Do‘st qo‘shish",
+  "otherUserFriendRequestSent": "So‘rov yuborildi",
+  "otherUserMemberFallback": "A’zo"
+}

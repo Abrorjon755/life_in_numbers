@@ -1,0 +1,398 @@
+{
+  "@@locale": "en",
+
+  "loginLanguageSheetTitle": "Choose language",
+  "loginLanguageSheetSelectButton": "Select",
+  "loginLanguageRussian": "Русский",
+  "loginLanguageUzbek": "O‘zbekcha",
+  "loginLanguageEnglish": "English",
+
+  "loginPhoneNotFoundError": "Phone number not found",
+  "loginRegistrationTitle": "Sign in",
+  "loginRegistrationSubtitle": "Enter your phone number to continue",
+  "loginPhoneLabel": "Phone number",
+  "loginPhoneHint": "99 123 45 67",
+  "loginPhonePrefix": "+998",
+  "loginContinueButton": "Continue",
+
+  "loginAgreementPrefix": "By continuing, you agree to the ",
+  "loginAgreementTerms": "Terms of Service",
+  "loginAgreementMiddle": " and ",
+  "loginAgreementPrivacyPolicy": "Privacy Policy",
+  "loginAgreementSuffix": ".",
+
+  "otpGenericError": "Something went wrong. Try again.",
+  "otpSmsResent": "SMS code resent",
+  "otpTitle": "Verification",
+  "otpSubtitle": "Enter the code sent to {phone}",
+  "@otpSubtitle": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "otpResendSms": "Resend SMS",
+  "otpResendSmsIn": "Resend in {time}",
+  "@otpResendSmsIn": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "otpConfirmButton": "Confirm",
+
+  "homeTitle": "Home",
+  "homeMyClassesSectionTitle": "My classes",
+  "homeTodayLessonsSectionTitle": "Lessons today",
+  "homeAllButton": "All",
+  "homeLoadError": "Failed to load",
+  "homeRetryButton": "Retry",
+  "homeNotifications": "Notifications",
+  "homeAllClasses": "All classes",
+  "homeAllLessons": "All lessons",
+  "homeLessonStatusCompleted": "Completed",
+  "homeLessonStatusNow": "Now",
+  "homeLessonStatusUpcoming": "Upcoming",
+
+  "commonLoading": "Loading",
+  "commonError": "Error",
+  "commonLoadError": "Failed to load",
+  "commonRetry": "Retry",
+
+  "commonPageNotFound": "Page not found: {error}",
+  "@commonPageNotFound": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "commonInvalidOtpRequest": "Invalid OTP request",
+
+  "comingSoonWithTitle": "{title} (coming soon)",
+  "@comingSoonWithTitle": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+
+  "mainNavHome": "Home",
+  "mainNavJournal": "Journal",
+  "mainNavChats": "Chats",
+  "mainNavProfile": "Profile",
+
+  "journalTitle": "Journal",
+  "chatTitle": "Chats",
+  "chatListEmpty": "No conversations yet",
+  "chatListEmptyHint": "Message a friend from their profile.",
+  "chatInputHint": "Type a message…",
+  "chatSendTooltip": "Send",
+  "chatNotFriends": "You must be friends to chat.",
+  "chatUnreadBadge": "{count, plural, =1{1}other{{count}}}",
+  "@chatUnreadBadge": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "chatLoadingOlder": "Loading earlier messages…",
+  "chatTimeJustNow": "Now",
+  "chatTimeYesterday": "Yesterday",
+  "otherUserOpenChatTooltip": "Message",
+  "friendsOpenChatTooltip": "Chat",
+  "profileTitle": "Profile",
+  "profileMenuSettings": "Settings",
+  "profileMenuTerms": "Terms of use",
+  "profileMenuSupport": "Support",
+  "profileSupportTelegram": "Write via Telegram",
+  "profileMenuLogout": "Logout",
+  "profileLogoutConfirmTitle": "Are you sure you want to log out?",
+
+  "profilePersonalDataTitle": "Personal data",
+  "profilePersonalDataIdLabel": "ID",
+  "profilePersonalDataDobLabel": "Date of birth",
+  "profilePersonalDataGenderLabel": "Gender",
+  "profilePersonalDataPhoneLabel": "Contact phone number",
+  "profilePersonalDataAddressLabel": "Address",
+  "profilePersonalDataPassportLabel": "Passport series and number",
+
+  "profileAvatarSheetTitle": "Avatar",
+  "profileAvatarSheetGallery": "Upload from gallery",
+  "profileAvatarSheetCamera": "Take a photo",
+  "profileAvatarSheetSetPhoto": "Set photo",
+  "profileAvatarSheetDeletePhoto": "Delete photo",
+
+  "settingsLanguageTitle": "Language",
+  "commonNo": "No",
+  "commonYes": "Yes",
+  "commonCancel": "Cancel",
+  "commonClose": "Close",
+  "commonErrorGeneric": "Error",
+  "commonSomethingWrong": "Something went wrong",
+
+  "shellNavDashboard": "Dashboard",
+  "shellNavCalendar": "Calendar",
+  "shellNavMilestones": "Milestones",
+  "shellNavChats": "Chats",
+  "shellNavProfile": "Profile",
+
+  "profileSectionSocial": "Social",
+  "profileSectionAccount": "Account",
+  "profileSectionAppearance": "Appearance",
+
+  "profileFriendsTitle": "Friends",
+  "profileFriendsSubtitleEmpty": "Connect with people you know",
+  "profileFriendsConnections": "{count, plural, =1{1 connection}other{{count} connections}}",
+  "@profileFriendsConnections": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+
+  "profileNavEditTitle": "Edit profile",
+  "profileNavEditSubtitle": "Name, bio, and photo",
+  "profileNavPrivacyTitle": "Privacy",
+  "profileNavPrivacySubtitle": "Who can see your stats and activity",
+
+  "profileThemeLabel": "Theme",
+  "themeModeSystem": "System",
+  "themeModeLight": "Light",
+  "themeModeDark": "Dark",
+  "profileAppearanceHint": "Theme and language update instantly everywhere in the app.",
+  "profileThemeModeSubtitleSystem": "Matches your phone or tablet settings",
+  "profileThemeModeSubtitleLight": "Bright backgrounds and accents",
+  "profileThemeModeSubtitleDark": "Dimmed backgrounds, easier at night",
+
+  "profileLanguageLabel": "Language",
+  "profileLanguageSheetHint": "Drag the handle up for more room. Tap a language to switch immediately.",
+  "profileLanguageSubtitleEn": "English interface",
+  "profileLanguageSubtitleRu": "Russian interface",
+  "profileLanguageSubtitleUz": "Uzbek interface",
+  "profileLanguageUpdated": "Language updated",
+
+  "profileSessionLabel": "Session",
+
+  "profileLoadErrorTitle": "Could not load your profile",
+  "profileLoadErrorSubtitle": "Pull to refresh or try again.",
+
+  "profileBirthDateLabel": "Birth date",
+  "profileBirthDateSubtitle": "Used for life stats",
+  "profileBirthDateNotSet": "Not set",
+
+  "profileFriendsCountBadge": "{count, plural, =1{1 friend}other{{count} friends}}",
+  "@profileFriendsCountBadge": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+
+  "milestonesTimelineTitle": "Milestones",
+  "milestonesTimelineSubtitle": "Your journey, year by year.",
+  "milestonesEmptyBodyHint": "Record wins, milestones, and turning points — they build your story over time.",
+  "milestonesEmptyTitle": "Nothing here yet",
+  "milestonesFabAdd": "Add",
+  "milestonesEmptyPrimary": "Add milestone",
+  "milestoneSummaryMilestonesPart": "{count, plural, =1{1 milestone}other{{count} milestones}}",
+  "@milestoneSummaryMilestonesPart": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "milestoneSummaryYearsPart": "{count, plural, =1{1 year}other{{count} years}}",
+  "@milestoneSummaryYearsPart": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "milestoneSummarySeparator": " · ",
+  "milestonesYearMomentsLine": "{count, plural, =1{1 moment}other{{count} moments}}",
+  "@milestonesYearMomentsLine": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "milestonesRemoveTitle": "Remove milestone?",
+  "milestonesRemoveBody": "This cannot be undone. \"{title}\" will be permanently removed.",
+  "@milestonesRemoveBody": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "milestonesRemoveConfirm": "Remove",
+  "milestonesLoadFailedTitle": "Could not load milestones",
+
+  "friendsTitle": "Friends",
+  "friendsFindPeopleTooltip": "Find people",
+  "friendsTabRequests": "Requests",
+  "friendsTabRequestsWithCount": "Requests · {count}",
+  "@friendsTabRequestsWithCount": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "friendsTabYourFriendsCount": "Your friends ({count})",
+  "@friendsTabYourFriendsCount": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "friendsCaughtUpTitle": "You are all caught up",
+  "friendsCaughtUpBody": "Incoming friend requests appear here.",
+  "friendRequestStubTitle": "Friend request",
+  "friendRequestWantsConnect": "Wants to connect",
+  "friendsDecline": "Decline",
+  "friendsAccept": "Accept",
+  "friendsNoFriendsYetTitle": "No friends yet",
+  "friendsNoFriendsBody": "Send requests from profiles, or discover people below.",
+  "friendsFindPeopleCta": "Find people",
+  "friendsCouldNotLoad": "Could not load friends",
+  "friendsSinceLine": "Friends since {date}",
+  "@friendsSinceLine": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+
+  "dashboardLifeInNumbers": "Life in Numbers",
+  "dashboardYourLifeHeadline": "Your life, right now",
+  "dashboardFriendsSinceLine": "{date} · Tap to view profile",
+  "@dashboardFriendsSinceLine": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+
+  "addMilestoneTitle": "New milestone",
+  "addMilestoneLead": "Capture a moment that mattered — you can edit this later from your timeline.",
+  "addMilestoneSectionDetails": "Details",
+  "addMilestoneSectionDetailsHint": "A clear title helps your future self remember the moment.",
+  "addMilestoneTitleLabel": "Title",
+  "addMilestoneTitleHint": "e.g. Finished my thesis",
+  "addMilestoneTitleError": "Add a title to save this milestone",
+  "addMilestoneDescLabel": "Description",
+  "addMilestoneDescHint": "Optional — what happened, where, who was there?",
+  "addMilestoneWhenTitle": "When did it happen?",
+  "addMilestoneToday": "Today",
+  "addMilestoneYesterday": "Yesterday",
+  "addMilestoneTomorrow": "Tomorrow",
+  "addMilestonePickDateHint": "Dates can be in the future (e.g. an upcoming milestone).",
+  "addMilestoneSectionCategory": "Category",
+  "addMilestoneSectionCategoryHint": "Pick what fits best — it only affects how the entry is grouped.",
+  "addMilestoneCancel": "Cancel",
+  "addMilestoneSave": "Save milestone",
+
+  "searchScreenHint": "Search username",
+  "searchScreenTitleFallback": "Search",
+
+  "otherUserProfileTitle": "Profile",
+  "userNotFound": "User not found",
+
+  "friendDashboardTitle": "Dashboard",
+  "friendMilestonesTitle": "Milestones",
+  "friendMilestonesPrivate": "Milestones are private for this friend.",
+  "friendMilestonesSubtitle": "Their milestones, year by year.",
+  "friendNoMilestonesYet": "No milestones yet.",
+
+  "friendTheirLifeHero": "Their life, right now",
+
+  "lifeMetricsUnavailable": "Life metrics are not available for this profile.",
+
+  "editProfileSave": "Save",
+  "editProfileDisplayNameLabel": "Display name",
+  "editProfileBioLabel": "Bio",
+  "profilePrivacyTitle": "Privacy",
+  "privacyToggleStatsFriends": "Show life stats to friends",
+  "privacyToggleHabitsFriends": "Show habits to friends",
+  "privacyToggleMilestonesFriends": "Show milestones to friends",
+  "friendRequestFrom": "From {name}",
+  "@friendRequestFrom": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+
+  "milestoneCategoryEducation": "Education",
+  "milestoneCategoryCareer": "Career",
+  "milestoneCategoryRelationship": "Relationship",
+  "milestoneCategoryTravel": "Travel",
+  "milestoneCategoryHealth": "Health",
+  "milestoneCategoryPersonal": "Personal",
+  "milestoneCategoryOther": "Other",
+
+  "dashboardNoData": "No data",
+  "dashboardStatDaysLived": "Days lived",
+  "dashboardStatWeeksLived": "Weeks lived",
+  "dashboardStatSleepYearsApprox": "~ Years sleeping (8h/day)",
+  "dashboardStatHeartbeatsApprox": "~ Heartbeats",
+  "dashboardStatBreathsApprox": "~ Breaths",
+  "dashboardStatLifeProgressPercent": "Life progress",
+  "dashboardLifeProgressSubtitle": "{percent}% of an assumed 80-year arc",
+  "@dashboardLifeProgressSubtitle": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+
+  "ageCounterYearsShort": "y",
+  "ageCounterMonthsShort": "mo",
+  "ageCounterCalendarNote": "(calendar)",
+  "ageCounterSinceBirthdayLine": "{years} y · {months} mo · since birthday",
+  "@ageCounterSinceBirthdayLine": {
+    "placeholders": {
+      "years": {},
+      "months": {}
+    }
+  },
+
+  "lifeCalendarBirthDateMissing": "Birth date missing",
+  "lifeCalendarTitle": "Life calendar",
+  "lifeCalendarIntro": "Each square is one week of your life. Scroll to move through the years, then tap a week to tag how it felt.",
+  "lifeCalendarMoodLegend": "Mood legend",
+  "lifeCalendarMoodProductive": "Productive",
+  "lifeCalendarMoodHappy": "Happy",
+  "lifeCalendarMoodHard": "Hard",
+  "lifeCalendarMoodTravel": "Travel",
+  "lifeCalendarMoodEmptyChip": "Empty",
+  "lifeCalendarMoodUntagged": "Untagged",
+  "lifeCalendarWeekHeader": "Week {weekNumber} · {year}",
+  "@lifeCalendarWeekHeader": {
+    "placeholders": {
+      "weekNumber": {},
+      "year": {}
+    }
+  },
+  "lifeCalendarWeekFeelPrompt": "How did this week feel?",
+  "lifeCalendarSaveWeek": "Save week",
+  "lifeCalendarWeekNoteOptional": "Optional note",
+
+  "authWelcomeTitle": "Welcome",
+  "authSignInSubtitle": "Sign in with your email and password.",
+  "authEmailLabel": "Email",
+  "authPasswordLabel": "Password",
+  "authSignInButton": "Sign in",
+  "authCreateAccountCta": "Create account",
+  "authRegisterTitle": "Create account",
+  "authRegisterSubtitle": "Use email and password (min. 6 characters).",
+  "authRegisterButton": "Register",
+  "authEmailHint": "you@example.com",
+  "authLoginErrorFallback": "Login error",
+  "authRegisterErrorFallback": "Registration error",
+
+  "onboardingHeroStep0": "Life in Numbers",
+  "onboardingHeroStep1": "Your profile",
+  "onboardingSubtitleStep0": "When were you born? We turn your lifespan into something you can see.",
+  "onboardingSubtitleStep1": "Pick a unique username and how others see you.",
+  "onboardingContinue": "Continue",
+  "onboardingUsernameLabel": "Username",
+  "onboardingUsernameHint": "your_name",
+  "onboardingDisplayNameLabel": "Display name",
+  "onboardingDisplayNameHint": "Alex",
+  "onboardingBioLabel": "Bio (optional)",
+  "onboardingBioHint": "A few words about you",
+  "onboardingBack": "Back",
+  "onboardingStart": "Start",
+  "onboardingErrorUsernameMinLength": "Username must be at least 3 characters",
+  "onboardingErrorUsernameChars": "Letters, numbers, and underscore only",
+  "onboardingErrorDisplayNameEmpty": "Add a display name",
+  "onboardingErrorNotSignedIn": "Not signed in",
+  "onboardingErrorUsernameTaken": "Username is taken",
+
+  "otherUserAddFriend": "Add friend",
+  "otherUserFriendRequestSent": "Friend request sent",
+  "otherUserMemberFallback": "Member"
+}

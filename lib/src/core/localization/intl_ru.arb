@@ -1,0 +1,398 @@
+{
+  "@@locale": "ru",
+
+  "loginLanguageSheetTitle": "Выберите язык",
+  "loginLanguageSheetSelectButton": "Выбрать",
+  "loginLanguageRussian": "Русский",
+  "loginLanguageUzbek": "O‘zbekcha",
+  "loginLanguageEnglish": "English",
+
+  "loginPhoneNotFoundError": "Номер телефона не найден",
+  "loginRegistrationTitle": "Вход",
+  "loginRegistrationSubtitle": "Введите номер телефона, чтобы продолжить",
+  "loginPhoneLabel": "Номер телефона",
+  "loginPhoneHint": "99 123 45 67",
+  "loginPhonePrefix": "+998",
+  "loginContinueButton": "Продолжить",
+
+  "loginAgreementPrefix": "Продолжая, вы соглашаетесь с ",
+  "loginAgreementTerms": "Условиями использования",
+  "loginAgreementMiddle": " и ",
+  "loginAgreementPrivacyPolicy": "Политикой конфиденциальности",
+  "loginAgreementSuffix": ".",
+
+  "otpGenericError": "Что-то пошло не так. Попробуйте снова.",
+  "otpSmsResent": "SMS-код отправлен повторно",
+  "otpTitle": "Подтверждение",
+  "otpSubtitle": "Введите код, отправленный на {phone}",
+  "@otpSubtitle": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "otpResendSms": "Отправить снова",
+  "otpResendSmsIn": "Отправить снова через {time}",
+  "@otpResendSmsIn": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "otpConfirmButton": "Подтвердить",
+
+  "homeTitle": "Главная",
+  "homeMyClassesSectionTitle": "Мои классы",
+  "homeTodayLessonsSectionTitle": "Уроки сегодня",
+  "homeAllButton": "Все",
+  "homeLoadError": "Ошибка загрузки",
+  "homeRetryButton": "Повторить",
+  "homeNotifications": "Уведомления",
+  "homeAllClasses": "Все классы",
+  "homeAllLessons": "Все уроки",
+  "homeLessonStatusCompleted": "Завершен",
+  "homeLessonStatusNow": "Сейчас",
+  "homeLessonStatusUpcoming": "Скоро",
+
+  "commonLoading": "Загрузка",
+  "commonError": "Ошибка",
+  "commonLoadError": "Ошибка загрузки",
+  "commonRetry": "Повторить",
+
+  "commonPageNotFound": "Страница не найдена: {error}",
+  "@commonPageNotFound": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "commonInvalidOtpRequest": "Неверный запрос OTP",
+
+  "comingSoonWithTitle": "{title} (скоро)",
+  "@comingSoonWithTitle": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+
+  "mainNavHome": "Главная",
+  "mainNavJournal": "Журнал",
+  "mainNavChats": "Чаты",
+  "mainNavProfile": "Профиль",
+
+  "journalTitle": "Журнал",
+  "chatTitle": "Чаты",
+  "chatListEmpty": "Пока нет переписок",
+  "chatListEmptyHint": "Напишите другу из его профиля.",
+  "chatInputHint": "Введите сообщение…",
+  "chatSendTooltip": "Отправить",
+  "chatNotFriends": "Вы можете общаться только с друзьями.",
+  "chatUnreadBadge": "{count, plural, =1{1}other{{count}}}",
+  "@chatUnreadBadge": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "chatLoadingOlder": "Загружаются предыдущие сообщения…",
+  "chatTimeJustNow": "Сейчас",
+  "chatTimeYesterday": "Вчера",
+  "otherUserOpenChatTooltip": "Написать",
+  "friendsOpenChatTooltip": "Чат",
+  "profileTitle": "Профиль",
+  "profileMenuSettings": "Настройки",
+  "profileMenuTerms": "Правила использования",
+  "profileMenuSupport": "Поддержка",
+  "profileSupportTelegram": "Написать через Telegram",
+  "profileMenuLogout": "Выход",
+  "profileLogoutConfirmTitle": "Вы точно хотите выйти с аккаунта?",
+
+  "profilePersonalDataTitle": "Личные данные",
+  "profilePersonalDataIdLabel": "ID",
+  "profilePersonalDataDobLabel": "Дата рождения",
+  "profilePersonalDataGenderLabel": "Пол",
+  "profilePersonalDataPhoneLabel": "Телефон номер для связи",
+  "profilePersonalDataAddressLabel": "Адрес",
+  "profilePersonalDataPassportLabel": "Серия и номер паспорта",
+
+  "profileAvatarSheetTitle": "Аватар",
+  "profileAvatarSheetGallery": "Загрузить из галереи",
+  "profileAvatarSheetCamera": "Сделать снимок",
+  "profileAvatarSheetSetPhoto": "Установить фото",
+  "profileAvatarSheetDeletePhoto": "Удалить фото",
+
+  "settingsLanguageTitle": "Язык",
+  "commonNo": "Нет",
+  "commonYes": "Да",
+  "commonCancel": "Отмена",
+  "commonClose": "Закрыть",
+  "commonErrorGeneric": "Ошибка",
+  "commonSomethingWrong": "Что-то пошло не так",
+
+  "shellNavDashboard": "Дашборд",
+  "shellNavCalendar": "Календарь",
+  "shellNavMilestones": "Вехи",
+  "shellNavChats": "Чаты",
+  "shellNavProfile": "Профиль",
+
+  "profileSectionSocial": "Соцсеть",
+  "profileSectionAccount": "Аккаунт",
+  "profileSectionAppearance": "Оформление",
+
+  "profileFriendsTitle": "Друзья",
+  "profileFriendsSubtitleEmpty": "Подключайтесь к знакомым",
+  "profileFriendsConnections": "{count, plural, =1{1 связь}other{{count} связей}}",
+  "@profileFriendsConnections": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+
+  "profileNavEditTitle": "Редактировать профиль",
+  "profileNavEditSubtitle": "Имя, био и фото",
+  "profileNavPrivacyTitle": "Конфиденциальность",
+  "profileNavPrivacySubtitle": "Кто видит вашу активность",
+
+  "profileThemeLabel": "Тема",
+  "themeModeSystem": "Системная",
+  "themeModeLight": "Светлая",
+  "themeModeDark": "Тёмная",
+  "profileAppearanceHint": "Тема и язык меняются сразу во всём приложении.",
+  "profileThemeModeSubtitleSystem": "Как в настройках устройства",
+  "profileThemeModeSubtitleLight": "Светлый интерфейс в любое время",
+  "profileThemeModeSubtitleDark": "Тёмный интерфейс, удобно ночью",
+
+  "profileLanguageLabel": "Язык",
+  "profileLanguageSheetHint": "Потяните селектор вверх, чтобы расширить окно. Нажмите язык — он применится сразу.",
+  "profileLanguageSubtitleEn": "Интерфейс на английском",
+  "profileLanguageSubtitleRu": "Интерфейс на русском",
+  "profileLanguageSubtitleUz": "Интерфейс на узбекском",
+  "profileLanguageUpdated": "Язык обновлён",
+
+  "profileSessionLabel": "Сессия",
+
+  "profileLoadErrorTitle": "Не удалось загрузить профиль",
+  "profileLoadErrorSubtitle": "Потяните для обновления или повторите попытку.",
+
+  "profileBirthDateLabel": "Дата рождения",
+  "profileBirthDateSubtitle": "Для расчётов статистики жизни",
+  "profileBirthDateNotSet": "Не указана",
+
+  "profileFriendsCountBadge": "{count, plural, =1{1 друг}other{{count} друзей}}",
+  "@profileFriendsCountBadge": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+
+  "milestonesTimelineTitle": "Вехи",
+  "milestonesTimelineSubtitle": "Ваш путь по годам.",
+  "milestonesEmptyBodyHint": "Фиксируйте успехи и поворотные моменты — так складывается ваша история.",
+  "milestonesEmptyTitle": "Пока пусто",
+  "milestonesFabAdd": "Добавить",
+  "milestonesEmptyPrimary": "Добавить веху",
+  "milestoneSummaryMilestonesPart": "{count, plural, =1{1 веха}other{{count} вех}}",
+  "@milestoneSummaryMilestonesPart": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "milestoneSummaryYearsPart": "{count, plural, =1{1 год}other{{count} лет}}",
+  "@milestoneSummaryYearsPart": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "milestoneSummarySeparator": " · ",
+  "milestonesYearMomentsLine": "{count, plural, =1{1 момент}other{{count} моментов}}",
+  "@milestonesYearMomentsLine": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "milestonesRemoveTitle": "Удалить веху?",
+  "milestonesRemoveBody": "Это нельзя отменить. Веха «{title}» будет удалена навсегда.",
+  "@milestonesRemoveBody": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "milestonesRemoveConfirm": "Удалить",
+  "milestonesLoadFailedTitle": "Не удалось загрузить вехи",
+
+  "friendsTitle": "Друзья",
+  "friendsFindPeopleTooltip": "Найти людей",
+  "friendsTabRequests": "Запросы",
+  "friendsTabRequestsWithCount": "Запросы · {count}",
+  "@friendsTabRequestsWithCount": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "friendsTabYourFriendsCount": "Ваши друзья ({count})",
+  "@friendsTabYourFriendsCount": {
+    "placeholders": {
+      "count": {"type": "num"}
+    }
+  },
+  "friendsCaughtUpTitle": "Вы в курсе всех событий",
+  "friendsCaughtUpBody": "Входящие запросы в друзья появятся здесь.",
+  "friendRequestStubTitle": "Запрос в друзья",
+  "friendRequestWantsConnect": "Хочет подключиться",
+  "friendsDecline": "Отклонить",
+  "friendsAccept": "Принять",
+  "friendsNoFriendsYetTitle": "Пока нет друзей",
+  "friendsNoFriendsBody": "Отправляйте запросы из профилей или находите людей ниже.",
+  "friendsFindPeopleCta": "Найти людей",
+  "friendsCouldNotLoad": "Не удалось загрузить друзей",
+  "friendsSinceLine": "Друзья с {date}",
+  "@friendsSinceLine": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+
+  "dashboardLifeInNumbers": "Жизнь в цифрах",
+  "dashboardYourLifeHeadline": "Ваша жизнь сейчас",
+  "dashboardFriendsSinceLine": "{date} · Откройте профиль касанием",
+  "@dashboardFriendsSinceLine": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+
+  "addMilestoneTitle": "Новая веха",
+  "addMilestoneLead": "Зафиксируйте важный момент — потом можно править во временной шкале.",
+  "addMilestoneSectionDetails": "Подробности",
+  "addMilestoneSectionDetailsHint": "Ясное название поможет позже вспомнить момент.",
+  "addMilestoneTitleLabel": "Заголовок",
+  "addMilestoneTitleHint": "напр. Защита диплома",
+  "addMilestoneTitleError": "Добавьте заголовок, чтобы сохранить веху",
+  "addMilestoneDescLabel": "Описание",
+  "addMilestoneDescHint": "Необязательно — что произошло, где, кто участвовал",
+  "addMilestoneWhenTitle": "Когда это было?",
+  "addMilestoneToday": "Сегодня",
+  "addMilestoneYesterday": "Вчера",
+  "addMilestoneTomorrow": "Завтра",
+  "addMilestonePickDateHint": "Допустимы будущие даты (например, предстоящая веха).",
+  "addMilestoneSectionCategory": "Категория",
+  "addMilestoneSectionCategoryHint": "Подберите по смыслу — только для группировки.",
+  "addMilestoneCancel": "Отмена",
+  "addMilestoneSave": "Сохранить",
+
+  "searchScreenHint": "Поиск по имени",
+  "searchScreenTitleFallback": "Поиск",
+
+  "otherUserProfileTitle": "Профиль",
+  "userNotFound": "Пользователь не найден",
+
+  "friendDashboardTitle": "Дашборд",
+  "friendMilestonesTitle": "Вехи",
+  "friendMilestonesPrivate": "У этого друга закрыты вехи.",
+  "friendMilestonesSubtitle": "Вехи друга по годам.",
+  "friendNoMilestonesYet": "Пока нет вех.",
+
+  "friendTheirLifeHero": "Их жизнь сейчас",
+
+  "lifeMetricsUnavailable": "Метрики жизни для этого профиля недоступны.",
+
+  "editProfileSave": "Сохранить",
+  "editProfileDisplayNameLabel": "Отображаемое имя",
+  "editProfileBioLabel": "Био",
+  "profilePrivacyTitle": "Конфиденциальность",
+  "privacyToggleStatsFriends": "Показывать друзьям статистику жизни",
+  "privacyToggleHabitsFriends": "Показывать друзьям привычки",
+  "privacyToggleMilestonesFriends": "Показывать друзьям вехи",
+  "friendRequestFrom": "От {name}",
+  "@friendRequestFrom": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+
+  "milestoneCategoryEducation": "Образование",
+  "milestoneCategoryCareer": "Карьера",
+  "milestoneCategoryRelationship": "Отношения",
+  "milestoneCategoryTravel": "Путешествия",
+  "milestoneCategoryHealth": "Здоровье",
+  "milestoneCategoryPersonal": "Личное",
+  "milestoneCategoryOther": "Другое",
+
+  "dashboardNoData": "Нет данных",
+  "dashboardStatDaysLived": "Дней прожито",
+  "dashboardStatWeeksLived": "Недель прожито",
+  "dashboardStatSleepYearsApprox": "~ Лет во сне (8 ч/день)",
+  "dashboardStatHeartbeatsApprox": "~ Сердцебиений",
+  "dashboardStatBreathsApprox": "~ Вдохов",
+  "dashboardStatLifeProgressPercent": "Прогресс жизни",
+  "dashboardLifeProgressSubtitle": "{percent}% от условной дуги 80 лет",
+  "@dashboardLifeProgressSubtitle": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+
+  "ageCounterYearsShort": "г",
+  "ageCounterMonthsShort": "мес",
+  "ageCounterCalendarNote": "(календарь)",
+  "ageCounterSinceBirthdayLine": "{years} г · {months} мес · с дня рождения",
+  "@ageCounterSinceBirthdayLine": {
+    "placeholders": {
+      "years": {},
+      "months": {}
+    }
+  },
+
+  "lifeCalendarBirthDateMissing": "Не указана дата рождения",
+  "lifeCalendarTitle": "Календарь жизни",
+  "lifeCalendarIntro": "Каждый квадрат — неделя вашей жизни. Листайте годы и нажимите на неделю, чтобы отметить настроение.",
+  "lifeCalendarMoodLegend": "Легенда настроений",
+  "lifeCalendarMoodProductive": "Продуктивно",
+  "lifeCalendarMoodHappy": "Радость",
+  "lifeCalendarMoodHard": "Тяжело",
+  "lifeCalendarMoodTravel": "Путешествие",
+  "lifeCalendarMoodEmptyChip": "Пусто",
+  "lifeCalendarMoodUntagged": "Без метки",
+  "lifeCalendarWeekHeader": "Неделя {weekNumber} · {year}",
+  "@lifeCalendarWeekHeader": {
+    "placeholders": {
+      "weekNumber": {},
+      "year": {}
+    }
+  },
+  "lifeCalendarWeekFeelPrompt": "Как прошла эта неделя?",
+  "lifeCalendarSaveWeek": "Сохранить неделю",
+  "lifeCalendarWeekNoteOptional": "Заметка (необязательно)",
+
+  "authWelcomeTitle": "Добро пожаловать",
+  "authSignInSubtitle": "Войдите с помощью почты и пароля.",
+  "authEmailLabel": "Email",
+  "authPasswordLabel": "Пароль",
+  "authSignInButton": "Войти",
+  "authCreateAccountCta": "Создать аккаунт",
+  "authRegisterTitle": "Создать аккаунт",
+  "authRegisterSubtitle": "Email и пароль (минимум 6 символов).",
+  "authRegisterButton": "Зарегистрироваться",
+  "authEmailHint": "you@example.com",
+  "authLoginErrorFallback": "Ошибка входа",
+  "authRegisterErrorFallback": "Ошибка регистрации",
+
+  "onboardingHeroStep0": "Life in Numbers",
+  "onboardingHeroStep1": "Ваш профиль",
+  "onboardingSubtitleStep0": "Когда вы родились? Мы покажем вашу жизнь наглядно.",
+  "onboardingSubtitleStep1": "Уникальный никнейм и как вас видят другие.",
+  "onboardingContinue": "Далее",
+  "onboardingUsernameLabel": "Имя пользователя",
+  "onboardingUsernameHint": "your_name",
+  "onboardingDisplayNameLabel": "Отображаемое имя",
+  "onboardingDisplayNameHint": "Алекс",
+  "onboardingBioLabel": "О себе (необязательно)",
+  "onboardingBioHint": "Несколько слов о вас",
+  "onboardingBack": "Назад",
+  "onboardingStart": "Начать",
+  "onboardingErrorUsernameMinLength": "Минимум 3 символа в имени пользователя",
+  "onboardingErrorUsernameChars": "Только буквы, цифры и подчёркивание",
+  "onboardingErrorDisplayNameEmpty": "Укажите отображаемое имя",
+  "onboardingErrorNotSignedIn": "Вы не авторизованы",
+  "onboardingErrorUsernameTaken": "Это имя пользователя занято",
+
+  "otherUserAddFriend": "Добавить в друзья",
+  "otherUserFriendRequestSent": "Запрос отправлен",
+  "otherUserMemberFallback": "Участник"
+}
